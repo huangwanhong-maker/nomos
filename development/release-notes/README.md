@@ -13,6 +13,7 @@ A running record, for readers, of what each commit made possible or better. It i
 
 | Date | Commits |
 |---|---|
+| [2026-12-03](2026-12-03.md) | Apportionment |
 | [2026-11-28](2026-11-28.md) | Progress toward declared targets |
 | [2026-11-23](2026-11-23.md) | Population games and evolutionary dynamics; the structure of regional economies |
 | [2026-11-21](2026-11-21.md) | Behaviours of three origins, kept apart and tallied |

@@ -21,6 +21,7 @@ nomos implements the general methods of the social sciences:
 - appraisal: multi-criteria decision analysis with screening and stability, cost–benefit analysis, Delphi and morphological fields (decision 0012);
 - allocation: who first, what and how much when there is not enough: rationing rules, the formulas of practice, reserve systems, sequences and lotteries, fair division, participatory budgeting (decision 0015), apportionment of whole units (decision 0020);
 - welfare: principles of distribution as orders over allocations, dominance, and options compared without adding principles together (decision 0015);
+- norms: constraints on agents' conduct read from a record of it: carriers (a charter one among others), the profile of a constraint with its marks, discovery with a holdout, and a model of how norms form in three registers (decision 0021);
 - surveys and social networks (planned).
 
 It builds on four sibling libraries:
@@ -67,7 +68,7 @@ nomos shares its governing principle with its sibling repositories: **modular, e
 ```
 nomos/
 ├── CMakeLists.txt   the project: one target nomos::<module> per module; the siblings added once
-├── measurement/ · indices/ · games/ · matching/ · choice/ · econometrics/ · agents/ · interaction/ · appraisal/ · psychometrics/ · microsimulation/ · allocation/ · welfare/    the modules written
+├── measurement/ · indices/ · games/ · matching/ · choice/ · econometrics/ · agents/ · interaction/ · appraisal/ · psychometrics/ · microsimulation/ · allocation/ · welfare/ · norms/    the modules written
 └── development/     decisions · ideas · release notes
 ```
 
@@ -140,4 +141,4 @@ When a change needs a sibling to change as well, commit them in dependency order
 
 ## 9. Current State
 
-As of 2026-10-25, the first six modules are written ([decision 0003](development/decisions/0003-the-first-modules.md)): `measurement`, `indices`, `games`, `matching`, `choice` and `econometrics`, each with its checks. `agents` followed on 2026-11-04 ([decision 0004](development/decisions/0004-agent-based-models.md)), and accessibility in `measurement` on 2026-11-09 ([decision 0008](development/decisions/0008-accessibility.md)). `psychometrics` and `microsimulation` followed on 2026-11-15 ([decision 0013](development/decisions/0013-microsimulation-and-psychometrics.md)), and `allocation` and `welfare` on 2026-11-20 ([decision 0015](development/decisions/0015-allocation-and-welfare-orders.md)), and behaviours of three origins in `agents` on 2026-11-21 ([decision 0016](development/decisions/0016-behaviours-of-three-origins.md)), and population games and evolutionary dynamics in `games` on 2026-11-23 ([decision 0017](development/decisions/0017-population-games-and-evolutionary-dynamics.md)), and the structure of regional economies in `measurement` the same day ([decision 0018](development/decisions/0018-the-structure-of-regional-economies.md)), and apportionment in `allocation` on 2026-12-03 ([decision 0020](development/decisions/0020-apportionment.md)). `surveys`, `networks` and `mechanisms` are planned.
+As of 2026-10-25, the first six modules are written ([decision 0003](development/decisions/0003-the-first-modules.md)): `measurement`, `indices`, `games`, `matching`, `choice` and `econometrics`, each with its checks. `agents` followed on 2026-11-04 ([decision 0004](development/decisions/0004-agent-based-models.md)), and accessibility in `measurement` on 2026-11-09 ([decision 0008](development/decisions/0008-accessibility.md)). `psychometrics` and `microsimulation` followed on 2026-11-15 ([decision 0013](development/decisions/0013-microsimulation-and-psychometrics.md)), and `allocation` and `welfare` on 2026-11-20 ([decision 0015](development/decisions/0015-allocation-and-welfare-orders.md)), and behaviours of three origins in `agents` on 2026-11-21 ([decision 0016](development/decisions/0016-behaviours-of-three-origins.md)), and population games and evolutionary dynamics in `games` on 2026-11-23 ([decision 0017](development/decisions/0017-population-games-and-evolutionary-dynamics.md)), and the structure of regional economies in `measurement` the same day ([decision 0018](development/decisions/0018-the-structure-of-regional-economies.md)), and apportionment in `allocation` on 2026-12-03 ([decision 0020](development/decisions/0020-apportionment.md)), and `norms` on 2026-12-04, proposed ([decision 0021](development/decisions/0021-norms-as-constraints.md)). `surveys`, `networks` and `mechanisms` are planned.

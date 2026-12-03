@@ -28,6 +28,7 @@ Each record captures one decision that shapes the structure, interfaces or tooli
 | [0018](0018-the-structure-of-regional-economies.md) | The structure of regional economies: shift-share (Dunn; Esteban-Marquillas), related and unrelated variety, relatedness (proximity and density), the complexity indices of regions and activities on tyche's ordering, fitness and complexity | Accepted, provisionally |
 | [0019](0019-progress-toward-declared-targets.md) | Progress toward declared targets: the compound rate, the value expected at the target year, the share of the distance covered, classed by declared floors (the United Nations Statistics Division's scheme by default) | Accepted, provisionally |
 | [0020](0020-apportionment.md) | Apportionment: whole units divided in proportion with the total kept exactly, by Hamilton's largest remainders and the divisor methods of Jefferson, Webster, Adams, Dean and Hill, on exact rationals, ties named and decided by a declared order | Accepted, provisionally |
+| [0021](0021-norms-as-constraints.md) | Norms as constraints read from a record: constraints and carriers (a charter one carrier among others), the profile of a constraint (regular, specific, violable, enforced, answered, written, in time) with its marks, discovery with a holdout, and a model of formation in three registers with its exact chain | Proposed |
 | [0010](0010-spatial-interaction-and-congestion.md) | Spatial interaction and congestion: Wilson's models, Lowry, routing games, Evans's combined equilibrium | Accepted, provisionally |
 
 ## 2. Template

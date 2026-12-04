@@ -1,0 +1,8 @@
+add_library(nomos_relational INTERFACE)
+add_library(nomos::relational ALIAS nomos_relational)
+target_include_directories(nomos_relational INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(nomos_relational INTERFACE nomos::econometrics calx::random)
+target_compile_features(nomos_relational INTERFACE cxx_std_20)
+if(NOMOS_CHECKS)
+  calx_add_check(check_nomos_relational SOURCES tests/check_relational.cpp LIBRARIES nomos::relational calx::random)
+endif()

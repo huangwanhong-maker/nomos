@@ -22,6 +22,7 @@ nomos implements the general methods of the social sciences:
 - allocation: who first, what and how much when there is not enough: rationing rules, the formulas of practice, reserve systems, sequences and lotteries, fair division, participatory budgeting (decision 0015), apportionment of whole units (decision 0020);
 - welfare: principles of distribution as orders over allocations, dominance, and options compared without adding principles together (decision 0015);
 - norms: constraints on agents' conduct read from a record of it: carriers (a charter one among others), the profile of a constraint with its marks, discovery with a holdout, and a model of how norms form in three registers (decision 0021);
+- relational: relational events read as a sequence (decision 0023): Butts's model as a conditional logit over whole or sampled risk sets, the history's statistics decayed by a half-life, held-out events ranked, simulation.
 - surveys and social networks (planned).
 
 It builds on four sibling libraries:
@@ -68,7 +69,7 @@ nomos shares its governing principle with its sibling repositories: **modular, e
 ```
 nomos/
 ├── CMakeLists.txt   the project: one target nomos::<module> per module; the siblings added once
-├── measurement/ · indices/ · games/ · matching/ · choice/ · econometrics/ · agents/ · interaction/ · appraisal/ · psychometrics/ · microsimulation/ · allocation/ · welfare/ · norms/    the modules written
+├── measurement/ · indices/ · games/ · matching/ · choice/ · econometrics/ · agents/ · interaction/ · appraisal/ · psychometrics/ · relational/ · microsimulation/ · allocation/ · welfare/ · norms/    the modules written
 └── development/     decisions · ideas · release notes
 ```
 

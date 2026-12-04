@@ -30,6 +30,7 @@ Each record captures one decision that shapes the structure, interfaces or tooli
 | [0020](0020-apportionment.md) | Apportionment: whole units divided in proportion with the total kept exactly, by Hamilton's largest remainders and the divisor methods of Jefferson, Webster, Adams, Dean and Hill, on exact rationals, ties named and decided by a declared order | Accepted, provisionally |
 | [0021](0021-norms-as-constraints.md) | Norms as constraints read from a record: constraints and carriers (a charter one carrier among others), the profile of a constraint (regular, specific, violable, enforced, answered, written, in time) with its marks, discovery with a holdout, and a model of formation in three registers with its exact chain | Proposed |
 | [0022](0022-several-populations.md) | Several populations: a population game on a product of simplices, each population with its own protocol and rate; the regimes a dynamic settles to from declared starts and draws, grouped, each with its share, whether it is Nash and whether it is stable under perturbation | Proposed |
+| [0023](0023-relational-events.md) | Relational events: Butts's model as a conditional logit over whole or sampled risk sets, the history's statistics, held-out ranks, simulation (proposed) | 2026-12-05 |
 | [0010](0010-spatial-interaction-and-congestion.md) | Spatial interaction and congestion: Wilson's models, Lowry, routing games, Evans's combined equilibrium | Accepted, provisionally |
 
 ## 2. Template

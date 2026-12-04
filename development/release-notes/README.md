@@ -13,6 +13,7 @@ A running record, for readers, of what each commit made possible or better. It i
 
 | Date | Commits |
 |---|---|
+| [2026-12-05](2026-12-05.md) | Relational events |
 | [2026-12-04](2026-12-04.md) | Several populations and the regimes their dynamics settle to; norms read from a record of conduct |
 | [2026-12-03](2026-12-03.md) | Apportionment |
 | [2026-11-28](2026-11-28.md) | Progress toward declared targets |
